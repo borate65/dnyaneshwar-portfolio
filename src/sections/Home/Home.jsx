@@ -11,7 +11,7 @@ import {
   Target,
 } from "lucide-react";
 import "./Home.scss";
-import developerPortrait from "../../Image/profile.jpg";
+import developerPortrait from "../../image/profile.jpg";
 
 const stats = [
   { icon: BriefcaseBusiness, value: "4+", label: "Years Experience" },
