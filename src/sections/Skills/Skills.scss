@@ -1,0 +1,11 @@
+.skills-section { background: radial-gradient(ellipse at 50% 100%, rgba(0, 132, 255, .08), transparent 50%), #06172c; }
+.skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.skill-card { padding: 25px 22px; transition: .25s; }
+.skill-card:hover { transform: translateY(-6px); border-color: rgba(32,213,255,.4); }
+.skill-title { display: flex; align-items: center; gap: 11px; margin-bottom: 22px; }
+.skill-title svg { color: var(--cyan); }
+.skill-title h3 { margin: 0; font-size: 1.08rem; }
+.skill-tags { display: flex; flex-wrap: wrap; gap: 9px; }
+.skill-tags span { padding: 8px 10px; border: 1px solid rgba(145,190,230,.16); border-radius: 7px; color: #d7e8fa; background: rgba(4,19,36,.42); font-size: .78rem; }
+@media (max-width: 900px) { .skills-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .skills-grid { grid-template-columns: 1fr; } }

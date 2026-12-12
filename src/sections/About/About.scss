@@ -1,0 +1,113 @@
+.about-section {
+  background: #081b31;
+}
+.about-layout {
+  display: grid;
+  grid-template-columns: 0.72fr 1.2fr 0.9fr;
+  align-items: center;
+  gap: 30px;
+}
+.about-photo {
+  position: relative;
+  overflow: hidden;
+  min-height: 340px;
+}
+.about-photo img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+}
+.photo-tag {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: rgba(4, 20, 38, 0.88);
+  color: var(--cyan);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.about-description h3 {
+  margin: 0 0 7px;
+  font-size: 1.65rem;
+}
+.about-description h4 {
+  margin: 0 0 18px;
+  color: var(--cyan);
+  font-size: 1rem;
+}
+.about-description p,
+.journey-card p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+.fact-grid {
+  display: grid;
+  gap: 14px;
+  margin-top: 22px;
+}
+.fact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #dcecff;
+  font-size: 0.9rem;
+}
+.fact svg,
+.journey-icon {
+  color: var(--cyan);
+}
+.journey-card {
+  padding: 26px;
+  background: linear-gradient(145deg, #0e2b4b, #0a2039);
+}
+.journey-icon {
+  display: grid;
+  width: 45px;
+  height: 45px;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(32, 213, 255, 0.1);
+}
+.journey-card h3 {
+  margin: 16px 0 8px;
+}
+.journey-card p {
+  font-size: 0.9rem;
+}
+.journey-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  color: var(--cyan);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.journey-line i {
+  flex: 1;
+  height: 1px;
+  background: rgba(32, 213, 255, 0.5);
+}
+@media (max-width: 900px) {
+  .about-layout {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+  .journey-card {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 600px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+  .about-photo,
+  .about-photo img {
+    min-height: 300px;
+    height: 300px;
+  }
+  .journey-card {
+    grid-column: auto;
+  }
+}
