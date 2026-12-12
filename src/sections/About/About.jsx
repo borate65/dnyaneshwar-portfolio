@@ -1,6 +1,6 @@
 import { MapPin, GraduationCap, BriefcaseBusiness, Heart } from "lucide-react";
 import "./About.scss";
-import developerPortrait from "../../Image/profile.jpg";
+import developerPortrait from "../../image/profile.jpg";
 const facts = [
   { icon: MapPin, text: "Airoli, Navi Mumbai" },
   { icon: GraduationCap, text: "Bachelor of Engineering" },
